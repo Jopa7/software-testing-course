@@ -1,0 +1,25 @@
+ID,Suite,Title,Preconditions,Steps,Expected results,Test data,Priority,Severity,Type,Automation,Design status,Execution result,Notes
+OB-1,iPhone 16 Pro Max,Search product listings,Access to the website; mobile viewport 440 × 956 px; Slow 4G network throttling in browser DevTools.,"1. Open OLX.ba.
+2. Focus the Search field.
+3. Enter PlayStation 5.
+4. Select the search icon.","1. The website loads.
+2. The search field expands and accepts input.
+3. The query is accepted and suggested searches appear.
+4. The results correspond to the PlayStation 5 search query.","https://olx.ba/
+PlayStation 5",High,Critical,Functional,Manual,Documented,Not recorded,"Original device profile: iPhone 16 Pro Max (emulated viewport, not physical device). Severity is preserved from the course export."
+OB-2,iPhone 16 Pro Max,Filter search results by category,Access to the website; mobile viewport 440 × 956 px; Slow 4G network throttling in browser DevTools.,"1. Open OLX.ba.
+2. Focus the Search field.
+3. Enter PlayStation 5.
+4. Submit the search.
+5. Open Category.
+6. Select Video Games.
+7. Select PC and Console Games.","1. The website loads.
+2. The search field accepts input.
+3. The query is accepted.
+4. Search results appear.
+5. Relevant category options appear.
+6. Relevant subcategories appear.
+7. The displayed results match the search query and selected category.","https://olx.ba/
+PlayStation 5
+Original category labels: Video igre > Igre za PC i konzole",Medium,Major,Functional,Manual,Documented,Not recorded,Original title referred to sorting; corrected to filtering because category selection restricts the results.
+OB-3,iPhone 16 Pro Max,Sort product listings,Access to the website; mobile viewport 440 × 956 px; Slow 4G network throttling in browser DevTools.,1. Open OLX.ba.,1. Not specified in the original case.,https://olx.ba/,Medium,Normal,Functional,Manual,Incomplete,Not recorded,"Sorting steps, criteria and expected outcome were not documented in the course export."

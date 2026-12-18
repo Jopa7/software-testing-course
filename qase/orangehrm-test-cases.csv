@@ -1,0 +1,42 @@
+ID,Suite,Title,Preconditions,Steps,Expected results,Test data,Priority,Severity,Type,Automation,Design status,Execution result,Notes
+ORANGEHRM-1,Candidates,Filter candidates by Job Title,The user is logged in and has access to Recruitment.,"1. Open the Recruitment page.
+2. Open the Job Title dropdown.
+3. Select Account Assistant.
+4. Click Search.","1. The Recruitment page loads.
+2. The Job Title dropdown opens and displays its options.
+3. Account Assistant is displayed as the selected value.
+4. Every returned candidate meets the selected Job Title criterion; candidates outside the criterion are excluded. Check against known matching and non-matching test records.","https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+Account Assistant",High,Normal,Functional,Manual,Documented,Not recorded,Corrected a spelling inconsistency in the original test data. The original expected result was clarified; ensure the selected value has known matching records before execution.
+ORANGEHRM-2,Candidates,Filter candidates by Vacancy,The user is logged in and has access to Recruitment.,"1. Open the Recruitment page.
+2. Open the Vacancy dropdown.
+3. Select QA Engineer.
+4. Click Search.","1. The Recruitment page loads.
+2. The Vacancy dropdown opens and displays its options.
+3. QA Engineer is displayed as the selected value.
+4. Every returned candidate meets the selected Vacancy criterion; candidates outside the criterion are excluded. Check against known matching and non-matching test records.","https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+QA Engineer",High,Normal,Functional,Manual,Documented,Not recorded,The original expected result was clarified; ensure the selected value has known matching records before execution.
+ORANGEHRM-3,Candidates,Filter candidates by Hiring Manager,The user is logged in and has access to Recruitment.,"1. Open the Recruitment page.
+2. Open the Hiring Manager dropdown.
+3. Select Rahul Patil.
+4. Click Search.","1. The Recruitment page loads.
+2. The Hiring Manager dropdown opens and displays its options.
+3. Rahul Patil is displayed as the selected value.
+4. Every returned candidate meets the selected Hiring Manager criterion; candidates outside the criterion are excluded. Check against known matching and non-matching test records.","https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+Rahul Patil",High,Normal,Functional,Manual,Documented,Not recorded,The original expected result was clarified; ensure the selected value has known matching records before execution.
+ORANGEHRM-4,Candidates,Filter candidates by keyword,The user is logged in and has access to Recruitment.,"1. Open the Recruitment page.
+2. Focus the Keywords field.
+3. Enter QA.
+4. Click Search.","1. The Recruitment page loads.
+2. The Keywords field is ready for input.
+3. The field accepts the keyword.
+4. The results contain candidates matching the keyword according to the application’s keyword filtering rules. Verify against known test records.","https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+QA",High,Normal,Functional,Manual,Documented,Not recorded,Expected result clarified in the portfolio version.
+ORANGEHRM-5,Candidates,Enter the application start date manually,The user is logged in and has access to Recruitment.,"1. Open the Recruitment page.
+2. Focus the From field under Date of Application.
+3. Enter the date using the format indicated by the field.
+4. Press Enter and inspect the result.","1. The Recruitment page loads.
+2. The date field permits manual input.
+3. A valid date in the configured format is accepted.
+4. Check whether the date is applied and the results respect the selected start date.","https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/viewCandidates
+Original example: 2025.10.26; original stated format: yyyy/mm/dd.",Medium,Major,Functional,Manual,Documented,Not recorded,Original date example and documented format conflict. Confirm the actual configured date format and whether Search must be clicked before running; the original expectation of filtering on Enter has not been verified.
+ORANGEHRM-6,PIM,Filter employees by Employee Name,Access to the web application.,1. Open the PIM Employee List page.,1. The page loads.,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList,Medium,Normal,Functional,Manual,Incomplete,Not recorded,"Only the navigation step was present in the original export; name input, search and result verification were not documented."

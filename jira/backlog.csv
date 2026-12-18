@@ -1,0 +1,10 @@
+Issue key,Issue type,Summary,Parent key,Priority,Status,Description
+KTS-1,Epic,Product purchasing,,Medium,To Do,
+KTS-2,Story,"As a user, I want to search for products so that I can find them more easily.",KTS-1,Medium,To Do,Display products using pagination. Place the search field at the top of the page. Update search results as the user types.
+KTS-3,Task,Create a backend endpoint to search products by name,KTS-1,Medium,To Do,
+KTS-4,Story,"As a user, I want to add products to the cart so that I can place an order.",KTS-1,Medium,To Do,
+KTS-5,Epic,Shopping cart management,,Medium,To Do,
+KTS-6,Task,Create an Add to Cart button below each product,KTS-5,Medium,To Do,
+KTS-7,Story,"As a user, I want a Remove button beside each product in the cart so that I can remove it.",KTS-5,Medium,To Do,
+KTS-8,Story,"As a user, I want to enter my details at checkout so that I can order a product.",KTS-5,Medium,To Do,
+KTS-9,Bug,Checkout form does not accept last name input,KTS-5,Medium,To Do,The Last Name field does not accept input during checkout. See bug-report.md for steps and expected/actual results.
