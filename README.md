@@ -13,14 +13,6 @@ Practical software testing exercises completed during a QA course, covering manu
 | [API testing — Postman](postman/README.md) | Three importable Postman collections with 19 defined requests and basic JavaScript assertions |
 | [Final exam — Practical exercises](final-exam/README.md) | Two test case definitions and three bug reports with original screenshots |
 
-## Final assessment
-
-| Section | Score |
-| --- | ---: |
-| Theory | 45 / 50 |
-| Practical | 48 / 50 |
-| **Total before additional points** | **93 / 100** |
-| Additional points reported | 10 |
 
 ## Selected work
 
@@ -44,6 +36,5 @@ The [JSONPlaceholder CRUD collection](postman/jsonplaceholder-crud.postman_colle
 
 ## Scope and provenance
 
-These files are English-language portfolio versions of the original course exports and practical exam work. Formatting, terminology and some expected outcomes have been clarified; duplicate and unrelated example entries have been removed. The Postman request payloads and original assertions are preserved. No new execution results, bug reproductions or passing test statistics are claimed. The assessment scores were supplied by the course participant.
+These files are English-language portfolio versions of the original course exports and practical exam work. Formatting, terminology and some expected outcomes have been clarified. Postman request payloads and original assertions are preserved. No new execution results, bug reproductions or passing test statistics are claimed.
 
-**Josip Grgić**
