@@ -1,40 +1,47 @@
+
 # Software Testing Course
 
-Practical software testing exercises completed during a QA course, covering manual web testing, defect reporting, backlog management and API testing.
+A collection of practical assignments and projects completed during a software testing course.
 
-**Tools:** Qase, Jira, Postman and Chrome DevTools.
+## Skills & Tools
 
-## Portfolio
+- Manual and functional testing
+- Test case design and defect reporting
+- API testing with JavaScript assertions
+- Agile and Scrum fundamentals
+- Mobile web testing and network throttling
 
-| Area | Work |
+**Tools:** Jira, Qase, Postman, Chrome DevTools and Git.
+
+## Projects
+
+| Project | Description |
 | --- | --- |
-| [Manual testing — Qase](qase/README.md) | Nine test case designs for OrangeHRM and OLX.ba, including two explicitly incomplete cases |
-| [Defect tracking — Jira](jira/README.md) | An e-commerce backlog with epics, user stories, tasks and a checkout bug report |
-| [API testing — Postman](postman/README.md) | Three importable Postman collections with 19 defined requests and basic JavaScript assertions |
-| [Final exam — Practical exercises](final-exam/README.md) | Two test case definitions and three bug reports with original screenshots |
+| [Qase](qase/README.md) | Test cases for OrangeHRM and OLX.ba |
+| [Jira](jira/README.md) | Agile project management, epics, user stories, acceptance criteria and defect tracking |
+| [Postman](postman/README.md) | REST API testing using GET, POST, PUT, PATCH and DELETE requests |
+| [Final Exam](final-exam/README.md) | Practical test cases and functional and visual bug reports |
 
+## Practical Examples
 
-## Selected work
+### OrangeHRM
+Testing candidate search, recruitment filters and employee management (PIM).
 
-### Test case design
+[View test cases](qase/orangehrm-test-cases.md)
 
-[OrangeHRM](qase/orangehrm-test-cases.md) covers recruitment filtering and PIM. [OLX.ba](qase/olx-mobile-test-cases.md) covers mobile search and filtering under a Slow 4G network profile in Chrome DevTools.
+### OLX.ba
+Mobile web testing using an emulated iPhone viewport and Slow 4G network conditions.
 
-### Defect reporting
+[View test cases](qase/olx-mobile-test-cases.md)
 
-[Mobile navigation overflow — Demoblaze](final-exam/bug-reports/db-03-mobile-header-overflow.md)
+### Demoblaze
+Identification and documentation of a responsive layout issue affecting mobile navigation.
 
-<p align="center">
-  <img src="final-exam/screenshots/demoblaze-mobile-header.png" alt="Demoblaze shopping cart showing clipped mobile navigation" width="300">
-</p>
+![Mobile navigation overflow](final-exam/screenshots/demoblaze-mobile-header.png)
 
-[Checkout form defect](jira/bug-report.md) illustrates steps to reproduce, expected and actual behavior, severity, priority and environment.
+[View bug report](final-exam/bug-reports/db-03-mobile-header-overflow.md)
 
-### API testing
+### API Testing
+CRUD operations and automated HTTP response assertions using Postman.
 
-The [JSONPlaceholder CRUD collection](postman/jsonplaceholder-crud.postman_collection.json) contains GET, POST, PATCH and DELETE requests with basic status-code assertions. Other exercises cover Postman Echo and Fake Store API, including invalid routes.
-
-## Scope and provenance
-
-These files are English-language portfolio versions of the original course exports and practical exam work. Formatting, terminology and some expected outcomes have been clarified. Postman request payloads and original assertions are preserved. No new execution results, bug reproductions or passing test statistics are claimed.
-
+[View Postman collection](postman/jsonplaceholder-crud.postman_collection.json)
